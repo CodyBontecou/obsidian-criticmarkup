@@ -30,6 +30,14 @@ An Obsidian plugin that renders [CriticMarkup](https://criticmarkup.com/) syntax
 
 ## Installation
 
+### From Community Plugins
+
+1. Open **Settings → Community Plugins → Browse**
+2. Search for "CriticMarkup Rendering"
+3. Click **Install**, then **Enable**
+
+### Manual Installation
+
 1. Copy `main.js`, `manifest.json`, and `styles.css` into your vault's `.obsidian/plugins/obsidian-criticmarkup/` folder
 2. Enable the plugin in Obsidian Settings → Community Plugins
 
