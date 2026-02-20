@@ -49,6 +49,11 @@ npm run build    # production build
 npm run dev      # development build with sourcemaps
 ```
 
+
+## Inspiration
+
+This plugin was built in response to a request by u/AlexanderP79 in [this Reddit thread](https://www.reddit.com/r/ObsidianMD/comments/1r8vw0w/anyone_have_a_plugin_request/) — reliable CriticMarkup rendering in Live Preview and Reading mode.
+
 ## Author
 
 Cody Bontecou
