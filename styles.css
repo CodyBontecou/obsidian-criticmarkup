@@ -1,0 +1,54 @@
+/* CriticMarkup Rendering Styles */
+
+.critic-add {
+  color: var(--text-success, #2ecc71);
+  text-decoration: underline;
+  text-decoration-color: var(--text-success, #2ecc71);
+}
+
+.critic-del {
+  color: var(--text-error, #e74c3c);
+  text-decoration: line-through;
+  text-decoration-color: var(--text-error, #e74c3c);
+  opacity: 0.7;
+}
+
+.critic-sub-del {
+  color: var(--text-error, #e74c3c);
+  text-decoration: line-through;
+  text-decoration-color: var(--text-error, #e74c3c);
+  opacity: 0.7;
+}
+
+.critic-sub-add {
+  color: var(--text-success, #2ecc71);
+  text-decoration: underline;
+  text-decoration-color: var(--text-success, #2ecc71);
+}
+
+.critic-comment {
+  background-color: var(--text-highlight-bg, rgba(255, 208, 0, 0.4));
+  border-radius: 2px;
+  padding: 0 2px;
+  cursor: help;
+  font-size: 0.85em;
+  opacity: 0.8;
+}
+
+.critic-comment::before {
+  content: "💬 ";
+  font-size: 0.85em;
+}
+
+.critic-highlight {
+  background-color: var(--text-highlight-bg, rgba(255, 208, 0, 0.4));
+  border-radius: 2px;
+  padding: 0 2px;
+}
+
+/* Delimiter styling when visible */
+.critic-delimiter {
+  color: var(--text-faint);
+  font-size: 0.85em;
+  opacity: 0.5;
+}

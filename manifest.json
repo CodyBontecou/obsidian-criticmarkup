@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-criticmarkup",
+  "name": "CriticMarkup Rendering",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Renders CriticMarkup syntax (additions, deletions, substitutions, comments, highlights) in Live Preview and Reading mode.",
+  "author": "Cody Bontecou",
+  "isDesktopOnly": false
+}
